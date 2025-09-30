@@ -1,95 +1,103 @@
-# Job Portal App with MERN Stack
+Jobify: MERN Stack Job Portal
+A comprehensive job portal application built with the MERN (MongoDB, Express.js, React.js, Node.js) stack. Jobify allows users to seamlessly browse job listings, submit applications, and manage their professional journey.
 
-A comprehensive job portal application built using the MERN (MongoDB, Express.js, React.js, Node.js) stack. This application allows users to browse job listings, apply for jobs, and manage their applications seamlessly.
+Features
+Secure User Authentication: JWT-based authentication for both job seekers and employers, with password hashing using Bcrypt.
 
-## Features
+Dynamic Job Listings: Browse, search, and filter a wide range of job listings fetched from a MongoDB database.
 
-- **User Authentication:** Secure authentication using JWT (JSON Web Tokens) for both job seekers and employers.
-- **Job Listings:** Browse through a wide range of job listings fetched from MongoDB.
-- **Application Management:** Job seekers can manage their job applications, and employers can view and manage received applications.
-- **Responsive Design:** Ensures a seamless experience across all devices.
+Full Application Management: Job seekers can track their applications, while employers can efficiently manage incoming candidate submissions.
 
-## Technologies Used
+Cloud Image Uploads: User avatars and company logos are handled seamlessly using Cloudinary.
 
-- **Frontend:** React.js, React Router, Bootstrap
-- **Backend:** Node.js, Express.js, MongoDB
-- **Authentication:** JWT (JSON Web Tokens), Bcrypt (for password hash)
-- **Image Upload:** Cloudinary for storing and managing uploaded images
-- **Deployment:** Vercel (frontend), Render(backend), MongoDB Atlas (database)
+Responsive Design: A clean user interface built with Bootstrap ensures a great experience on all devices.
 
-## Getting Started
+Technologies Used
+Frontend: React.js, React Router, Bootstrap
 
-To get a local copy up and running follow these simple steps.
+Backend: Node.js, Express.js, MongoDB
 
-### Prerequisites
+Authentication: JSON Web Tokens (JWT), Bcrypt
 
-- Node.js installed on your machine with latest version or v22.2.0 above
-- MongoDB Atlas account (or local MongoDB server)
-- Cloudinary account for image storage
+Image Storage: Cloudinary
 
-### Installation
+Deployment: Vercel (Frontend), Render (Backend), MongoDB Atlas (Database)
 
-1. Clone the repo:
-   ```sh
-   git clone https://github.com/exclusiveabhi/react-job-portal.git
-   ```
-2. Install NPM packages:
+Getting Started
+Follow these steps to get a local copy of the project up and running.
 
-   ```sh
-   cd react-job-portal
-   cd backend
-   npm install
-   cd..
-   cd frontend
-   npm install
-   ```
+Prerequisites
+Node.js (v22.2.0 or higher)
 
-3. ## If you don't want to change the`.env` credentials skip step 4 and move to step 5.
+MongoDB Atlas account
 
-4. Set up environment variables:
+Cloudinary account
 
-   - Create a `config.env` file after creating a `config folder` in the backend directory, containing the following variables:
+Installation
+Clone the repository:
 
-   ```env
-   PORT=
-   CLOUDINARY_API_KEY=
-   CLOUDINARY_API_SECRET=
-   CLOUDINARY_CLOUD_NAME=
-   FRONTEND_URL=
-   DB_URL=
-   JWT_SECRET_KEY=
-   JWT_EXPIRE=
-   COOKIE_EXPIRE=
-   ```
+Bash
 
-   Replace each value with your specific configuration details.
+git clone https://github.com/YashG504/Jobify.git
+Navigate to the project directory:
 
-5. Run the application backend (make sure you are in `/backend` directory) :
+Bash
 
-   ```sh
-   node server.js
-   ```
+cd Jobify
+Install backend dependencies:
 
-6. Run the application frontend (make sure you are in `/frontend` directory) :
-   ```sh
-   npm run dev
-   ```
-7. Open your browser and navigate to `http://localhost:5173` to view the app.
+Bash
 
-## Contributing
+cd backend
+npm install
+Install frontend dependencies:
 
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+Bash
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request (`we will merge within 24 hour`)
+cd ../frontend
+npm install
+Set up environment variables:
+In the /backend directory, create a config folder. Inside it, create a file named config.env and add the following variables with your credentials:
 
-## Please give a star ⭐ to the repository if you like it.
+Code snippet
 
-## Contact
+PORT=4000
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+FRONTEND_URL=http://localhost:5173
+DB_URL=your_mongodb_atlas_url
+JWT_SECRET_KEY=your_super_secret_key
+JWT_EXPIRE=7d
+COOKIE_EXPIRE=7
+Run the backend server:
+(Make sure you are in the /backend directory)
 
-Abhishek Rajput - [GitHub](https://github.com/exclusiveabhi)
+Bash
 
-Project Link: [https://github.com/exclusiveabhi/react-job-portal.git](https://github.com/exclusiveabhi/react-job-portal.git)
+node server.js
+Run the frontend application:
+(Make sure you are in the /frontend directory)
+
+Bash
+
+npm run dev
+You can now view the app in your browser at http://localhost:5173.
+
+Contributing
+Contributions make the open-source community an amazing place to learn and create. Any contributions you make are greatly appreciated.
+
+Fork the Project
+
+Create your Feature Branch (git checkout -b feature/NewFeature)
+
+Commit your Changes (git commit -m 'Add some NewFeature')
+
+Push to the Branch (git push origin feature/NewFeature)
+
+Open a Pull Request
+
+Contact
+YASH GHOTEKAR - GitHub
+
+Project Link: https://github.com/YashG504/Jobify.git
